@@ -18,7 +18,7 @@
 # User Management and preferences
 * Integrated logins via (Facebook,Google) and registered or Guest user logins
 * Store logins
-* Adminsitrator login
+* Administrator login
 * Preferred Home page
 * Page layouts
 * Bookmarks
