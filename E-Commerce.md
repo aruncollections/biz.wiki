@@ -27,7 +27,7 @@
 * User usage pattern tracking with analytics
 * Website traffic
 
-#Marketing
+# Marketing
 * Ad Page to promote a product or seller
 * Recommendations based on users search pattern
 
