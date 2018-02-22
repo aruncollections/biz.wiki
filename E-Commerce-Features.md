@@ -1,6 +1,7 @@
 # **Catering Domain:**
 * Retail and Wholesale (Hybrid Model)
-* Manufacturing
+* Manufacturing - 
+(For example, Walmart allows customers to purchase products online, which may be directly from the manufacturer in some cases, pick up these products in the store, or even return them if a problem arises)
 
 # **Features:**
 * User Management and preferences
