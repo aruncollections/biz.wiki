@@ -1,5 +1,5 @@
 # **Catering Domain:**
-* Retail and Wholesale
+* Retail and Wholesale (Hybrid Model)
 * Manufacturing
 
 # **Features:**
